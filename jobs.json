@@ -1,0 +1,24 @@
+[
+  {
+    "title": "Frontend Developer",
+    "company": "Tech Solutions",
+    "location": "Mumbai",
+    "salary": "₹8,00,000",
+    "description": "We are looking for a skilled Frontend Developer to join our team. You will be responsible for creating beautiful and interactive user interfaces using modern web technologies. Experience with React, Vue.js, or Angular is preferred."
+  },
+ 
+  {
+    "title": "Backend Engineer",
+    "company": "StartupXYZ",
+    "location": "Bangalore",
+    "salary": "₹12,00,000",
+    "description": "Join our growing team as a Backend Engineer. You'll work on scalable systems, APIs, and databases. Strong knowledge of Node.js, Python, or Java required. Experience with cloud platforms is a plus."
+  },
+  {
+    "title": "UI/UX Designer",
+    "company": "Design Studio",
+    "location": "Delhi",
+    "salary": "₹6,50,000",
+    "description": "We're seeking a creative UI/UX Designer to craft amazing user experiences. You should have expertise in Figma, Adobe Creative Suite, and understanding of design principles and user research."
+  }
+]
